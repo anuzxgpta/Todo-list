@@ -22,10 +22,10 @@ A simple and user-friendly To-Do List application built using HTML, CSS, and Jav
 ```text
 To-Do-List/
 │
+├── README.md
 ├── index.html
-├── style.css
 ├── script.js
-└── README.md
+└── style.css
 ```
 
 ## 💻 How to Run
